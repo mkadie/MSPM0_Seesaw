@@ -1,3 +1,5 @@
+> **Unreviewed ADHD slop / Brain Dump post AI assistant pass**
+
 # MSPM0_Seesaw
 
 An [Adafruit Seesaw](https://www.adafruit.com/product/5690)-compatible I²C

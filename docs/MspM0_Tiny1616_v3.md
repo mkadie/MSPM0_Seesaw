@@ -1,3 +1,5 @@
+> **Unreviewed ADHD slop / Brain Dump post AI assistant pass**
+
 # MspM0_Tiny1616 v3 — Schematic Reference
 
 Source: `MspM0_Tiny1616 v3.pdf` (single sheet, dated 4/27/2026, exported from Neutron).

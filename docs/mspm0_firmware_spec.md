@@ -1,3 +1,5 @@
+> **Unreviewed ADHD slop / Brain Dump post AI assistant pass**
+
 # MSPM0G3507 Seesaw Firmware Spec — `MspM0_Tiny1616 v3`
 
 This is the spec for the firmware that will live on the MSPM0G3507 chip on our `MspM0_Tiny1616 v3` board. It ports the existing MSP430FR2311 Seesaw slave (see `prior_project_summary.md`) onto the new chip and the new pinout, and tightens the parts that gave us trouble before.

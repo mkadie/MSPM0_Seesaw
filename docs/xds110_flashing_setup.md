@@ -1,3 +1,5 @@
+> **Unreviewed ADHD slop / Brain Dump post AI assistant pass**
+
 # XDS110 (MSP-EXP432P401R) → TC2030 → MSPM0G3507 flashing setup
 
 Status as of 2026-05-29: **WORKING — flashed + verified the blink image end-to-end.**

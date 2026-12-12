@@ -1,3 +1,5 @@
+> **Unreviewed ADHD slop / Brain Dump post AI assistant pass**
+
 # Wiring Diagram — Fruit Jam ↔ MSPM0_Tiny1616 v3
 
 Draft v0.2. Covers two parallel buses, both permanent on the production PCB:
