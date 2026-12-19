@@ -122,6 +122,7 @@ ss = Seesaw(board.STEMMA_I2C(), addr=0x49)
 ## Credits & license
 
 Based on Adafruit's seesaw firmware and protocol (Dean Miller / Adafruit
-Industries). Licensed under the **BSD 3-Clause** license — the same license as
-Adafruit's seesaw — see [`LICENSE`](LICENSE). TI MSPM0 SDK register headers are
-included under TI's BSD license with their notices retained.
+Industries). The MSPM0 port, host tools and docs are **MIT** licensed — see
+[`LICENSE`](LICENSE). Anything derived from Adafruit's seesaw stays under Adafruit's
+BSD license, and the TI MSPM0 SDK register headers stay under TI's BSD license —
+see [`NOTICE.md`](NOTICE.md).
